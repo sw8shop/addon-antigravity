@@ -1,0 +1,29 @@
+manifest_version = 18
+id = "antigravity"
+name = "Antigravity"
+version = "0.1.14"
+description = "Runs Google Antigravity as an agent and plans new projects"
+
+[agent]
+command = ["bin/sw8shop-antigravity"]
+plan = true
+chat = "alone"
+history = true
+update = true
+read = true
+compact = true
+compact_text = true
+auto_compact = true
+clone = true
+send_now = true
+search = true
+usage = true
+
+[setup]
+title = "Antigravity account"
+command = ["bin/sw8shop-antigravity", "setup"]
+
+[[agent.controls]]
+id = "sign_in"
+title = "Sign in"
+setup = true
